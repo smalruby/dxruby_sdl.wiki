@@ -159,18 +159,8 @@ Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
 ## installation 
 
-    $mkdir smalruby
-    $cd smalruby
-    $touch gemfile
-
-Gemfileに記述します。
-
-    source "https://rubygems.org"
-
-    gem 'dxruby_sdl'
-    gem 'smalruby-editor'
-    gem 'rsdl'
-
-以下のコマンドを実行します。
-
-`bundle install`
+以下のコマンドを順番に実行します。
+    
+    $gem install dxruby_sdl
+    $gem install rsdl
+    
