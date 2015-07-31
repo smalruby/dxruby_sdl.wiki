@@ -158,7 +158,11 @@ Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
 ## installation 
 
-Gemfileを作って記述します。
+    mkdir smalruby
+    cd smalruby
+    touch gemfile
+
+Gemfileに記述します。
 
     source "https://rubygems.org"
 
