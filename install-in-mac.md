@@ -165,4 +165,4 @@ Gemfileを作って記述します。
     gem 'smalruby-editor'
     gem 'rsdl'
 
-
+`bundle install`
