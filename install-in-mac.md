@@ -161,6 +161,7 @@ Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
 以下のコマンドを順番に実行します。
     
-    $gem install dxruby_sdl
     $gem install rsdl
+    $gem install dxruby_sdl
+
     
