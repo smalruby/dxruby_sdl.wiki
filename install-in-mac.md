@@ -28,6 +28,7 @@ Command Line ToolsのInstallボタンをクリックします。
 ## Installation of Homebrew
 
 以下のコマンドを実行します。
+
 `usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"`
 
 次のように表示されますのでreturnキーを押します。
@@ -164,5 +165,7 @@ Gemfileを作って記述します。
     gem 'dxruby_sdl'
     gem 'smalruby-editor'
     gem 'rsdl'
+
+以下のコマンドを実行します。
 
 `bundle install`
