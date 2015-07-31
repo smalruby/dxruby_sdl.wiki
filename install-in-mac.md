@@ -153,3 +153,14 @@ SDLをインストールします。
 
 Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
+
+## installation 
+
+Gemfileを作って記述します。
+
+    source "https://rubygems.org"
+    gem 'dxruby_sdl'
+    gem 'smalruby-editor'
+    gem 'rsdl'
+
+
