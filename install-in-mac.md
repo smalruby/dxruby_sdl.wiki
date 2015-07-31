@@ -135,103 +135,18 @@ Installed openssl-1.0.1e to /Users/matsue-city15/.rbenv/versions/2.0.0-p247
 
 SDLをインストールします。
 
-`brew install sdl sdl_image sdl_mixer sdl_ttf https://gist.github.com/mitmul/5410467/raw/c4fa716635e951b61f489726976b10f00dd41306/sge.rb`
+`brew install sdl sdl_image sdl_mixer sdl_ttf sdl_sound libpng smpeg`
 
-しばらくして、以下のように表示されたらSDLのインストールが完了です。
+    $ curl -O http://www.digitalfanatics.org/cal/sge/files/sge030809.tar.gz
+    $ tar xvzf sge030809.tar.gz
+    $ cd sge030809
+    $ curl https://gist.github.com/steved555/963525/raw/7b638e4100f9dd1a9d00560b98ea2ddd4375b2b0/sge_030809_freetype.patch | patch
+    $ curl https://gist.github.com/steved555/963524/raw/c03396e1fb8bb87e9f4ba92597d087f730c6c48b/sge_030809_cmap.patch | patch
+    $ curl https://gist.github.com/steved555/963522/raw/5b277a0a6b08a1c077fbe2c96eead4ef1d761856/sge-030809-build.patch | patch
+    $ sed -i -e 's/-soname/-install_name/g' Makefile
+    $ make
+    $ sudo make install
 
-    (省略)
-    ==> Cloning git://github.com/flibitijibibo/libSGE.git
-    Cloning into '/Library/Caches/Homebrew/sge--git'...
-    remote: Counting objects: 78, done.
-    remote: Compressing objects: 100% (73/73), done.
-    remote: Total 78 (delta 5), reused 73 (delta 5)
-    Receiving objects: 100% (78/78), 267.15 KiB | 156 KiB/s, done.
-    Resolving deltas: 100% (5/5), done.
-    ==> export HAVE_SDL='y'
-    ==> make
-    ==> make install
-    🍺  /usr/local/Cellar/sge/r030809: 4 files, 44K, built in 4 seconds
 
 === Installation of Smalruby
 
-次のコマンドを実行します。
-
-`git clone https://github.com/smalruby/smalruby smalruby-lib`
-
-次のように表示されます。
-
-    Cloning into 'smalruby-lib'...
-    remote: Counting objects: 249, done.
-    remote: Compressing objects: 100% (184/184), done.
-    remote: Total 249 (delta 115), reused 187 (delta 53)
-    Receiving objects: 100% (249/249), 82.76 KiB, done.
-    Resolving deltas: 100% (115/115), done.
-
-次のコマンドを順番に実行します。
-
-    cd smalruby-lib/
-    echo 'gem: --no-ri --no-rdoc' > ~/.gemrc
-    gem install bundler
-
-次のように表示されます。
-
-    Successfully installed bundler-1.3.5
-    1 gem installed
-
-次のコマンドを実行します。
-
-`rbenv rehash`
-
-次のコマンドを実行します。
-
-`bundle`
-
-しばらくすると次のように表示されます。
-
-    Fetching gem metadata from https://rubygems.org/.........
-    Fetching gem metadata from https://rubygems.org/..
-    Resolving dependencies...
-    Installing rake (10.1.0)
-    Installing i18n (0.6.5)
-    Installing minitest (4.7.5)
-    Installing multi_json (1.8.2)
-    Installing atomic (1.1.14)
-    Installing thread_safe (0.1.3)
-    Installing tzinfo (0.3.38)
-    Installing activesupport (4.0.1)
-    Installing ast (1.1.0)
-    Using bundler (1.3.5)
-    (省略)
-    Installing rubocop (0.15.0)
-    Installing guard-rubocop (1.0.0)
-    Installing hashr (0.0.22)
-    Installing redcarpet (3.0.0)
-    Using smalruby (0.0.1) from source at /Users/matsue-city15/smalruby-lib
-    Installing travis-lint (1.7.0)
-    Installing yard (0.8.7.3)
-    Your bundle is complete!
-    Use `bundle show [gemname]` to see where a bundled gem is installed.
-
-次のコマンドを実行します。
-
-    rbenv rehash
-    rake build
-
-次のように表示されます。
-
-`smalruby 0.0.1 built to pkg/smalruby-0.0.1.gem.`
-
-次のコマンドを実行します。
-
-`gem install -l pkg/smalruby-0.0.1.gem`
-
-次のように表示されます。
-
-    Successfully installed smalruby-0.0.1
-    1 gem installed
-
-Samlrubyがインストールできたことを確認するために、サンプルプログラムを起動します。
-
-`rsdl samples/finding_cars.rb`
-
-画面をクリックすると○が表示され、escキーを押すと終了します。
