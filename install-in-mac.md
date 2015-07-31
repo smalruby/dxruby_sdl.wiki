@@ -135,8 +135,10 @@ Installed openssl-1.0.1e to /Users/matsue-city15/.rbenv/versions/2.0.0-p247
 
 SDLをインストールします。
 
+(1) SDL
 `brew install sdl sdl_image sdl_mixer sdl_ttf sdl_sound libpng smpeg`
 
+(2) SGE
     $ curl -O http://www.digitalfanatics.org/cal/sge/files/sge030809.tar.gz
     $ tar xvzf sge030809.tar.gz
     $ cd sge030809
@@ -147,6 +149,7 @@ SDLをインストールします。
     $ make
     $ sudo make install
 
+(3) MS PGohic (DXRuby's default font)
 
-=== Installation of Smalruby
+Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
