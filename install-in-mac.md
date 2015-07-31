@@ -139,6 +139,7 @@ SDLをインストールします。
 `brew install sdl sdl_image sdl_mixer sdl_ttf sdl_sound libpng smpeg`
 
 (2) SGE
+
     $ curl -O http://www.digitalfanatics.org/cal/sge/files/sge030809.tar.gz
     $ tar xvzf sge030809.tar.gz
     $ cd sge030809
@@ -159,6 +160,7 @@ Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 Gemfileを作って記述します。
 
     source "https://rubygems.org"
+
     gem 'dxruby_sdl'
     gem 'smalruby-editor'
     gem 'rsdl'
