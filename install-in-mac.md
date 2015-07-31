@@ -137,6 +137,7 @@ Installed openssl-1.0.1e to /Users/matsue-city15/.rbenv/versions/2.0.0-p247
 SDLをインストールします。
 
 (1) SDL
+
 `brew install sdl sdl_image sdl_mixer sdl_ttf sdl_sound libpng smpeg`
 
 (2) SGE
@@ -158,9 +159,9 @@ Install Microsoft Office:mac from http://www.microsoft.com/japan/mac.
 
 ## installation 
 
-    mkdir smalruby
-    cd smalruby
-    touch gemfile
+    $mkdir smalruby
+    $cd smalruby
+    $touch gemfile
 
 Gemfileに記述します。
 
