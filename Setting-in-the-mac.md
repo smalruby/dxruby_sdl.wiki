@@ -28,22 +28,19 @@ Command Line ToolsのInstallボタンをクリックします。
 ## Installation of Homebrew
 
 以下のコマンドを実行します。
-//cmd{
-/usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
-//}
+    usr/bin/ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
 
 次のように表示されますのでreturnキーを押します。
 
-//cmd{
+
 ==> This script will install:
 /usr/local/bin/brew
 /usr/local/Library/...
 /usr/local/share/man/man1/brew.1
-==> The following directories will be made group writable:
-/usr/local/.
+    ==> The following directories will be made group writable:
+    /usr/local/.
 
-Press ENTER to continue or any other key to abort
-//}
+    Press ENTER to continue or any other key to abort
 
 次のように表示されますのでコンピュータを使うときに入力するパスワードを入れてreturnキーを押します。ここで注意してほしいのは、入力したパスワードは秘密を守るために画面には表示されない。もし打ち間違えた場合はcontrolキーとuキーを同時に押すとやり直すことができる。
 
